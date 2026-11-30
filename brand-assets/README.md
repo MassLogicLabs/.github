@@ -8,8 +8,9 @@ truth. See [BRANDING.md](../BRANDING.md) for trademarks and attribution.
 
 - `logos/masslogic/` — MassLogic Labs wordmarks, on-light and on-dark, SVG and PNG.
 - `logos/mimo/` — MIMO wordmarks, on-light and on-dark, SVG and PNG.
+- `logos/icon/` — the shared brain and circuit icon, icon only. SVG, PNG sizes from 16 to 1024 px, favicon, app icons and social avatars. Serves both MassLogic Labs and MIMO.
 
-Print formats (.eps, .pdf) and icon-only files are available on request from
+Print formats (.eps, .pdf) are available on request from
 brand@masslogiclabs.com.
 
 ## Color
