@@ -21,7 +21,7 @@ brand@masslogiclabs.com.
 | Gold | `#D9A431` | CTAs, highlights, links on navy (underlined) |
 | Stone | `#F7ECD4` | Backgrounds, cards |
 
-Links on stone are navy with a navy underline. Never use gold text on stone; it fails WCAG AA contrast.
+Links on stone are navy with a navy underline. Never use gold text on stone (wordmarks excepted); it fails WCAG AA contrast.
 
 Do not use `#0D1B2A`, `#C9A227` or `#E0E1DD`. These are superseded.
 
