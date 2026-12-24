@@ -7,7 +7,7 @@
 
 <p align="center"><strong>Govern Every AI That Touches Your Brand.</strong></p>
 
-MIMO™ is the brand intelligence platform for the enterprise. It sits above the stack and governs every AI that touches a brand. The MarTech stack manages branding; MIMO governs brand. It teaches AI what a brand *means*, not just what it looks like — built on the only independently certified marketing standards, anchored by MASB.
+MIMO™ is the brand intelligence platform for the enterprise. It sits above the stack and governs every AI that touches a brand. The MarTech stack manages branding; MIMO governs brand. It teaches AI what a brand *means*, not just what it looks like — built on certified marketing standards, anchored by the MASB Universal Marketing Dictionary.
 
 MIMO is the platform from **MassLogic Labs**.
 
